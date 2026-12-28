@@ -8,7 +8,7 @@ Write ONE word or number after each colon. Don't change anything else on the lin
 - W2 `let a = 10; a = a % 4;` What is `a` now: 2
 - W3 Is `false` a string, a number or a boolean (string / number / boolean): boolean
 - W4 `function f(x) { x * 2; }` What does `f(4)` give back: undefined
-- W5 Let `n` be the number of characters in YOUR GitHub username (the one on line 1 of `script.js`). What is `n * 2 + 1`: 37
+- W5 Let `n` be the number of characters in YOUR GitHub username (the one on line 1 of `script.js`). What is `n * 2 + 1`: 31
 
 ## Explain it
 
