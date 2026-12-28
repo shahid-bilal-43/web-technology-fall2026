@@ -14,7 +14,7 @@ Use this object for W4: `const team = { city: "Quetta", wins: 7 };`
 
 - W4 Which of these is a KEY in `team` (Quetta / wins / 7): wins
 - W5 `JSON.stringify(team)` turns the object into (text / number / array): text
-- W6 Let `n` be the number of characters in YOUR GitHub username (the one on line 1 of `script.js`). `let total = 0; for (let i = 0; i < n; i++) { total = total + 3; }` What is `total` at the end: 54
+- W6 Let `n` be the number of characters in YOUR GitHub username (the one on line 1 of `script.js`). `let total = 0; for (let i = 0; i < n; i++) { total = total + 3; }` What is `total` at the end: 45
 
 ## Explain it
 
